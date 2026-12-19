@@ -1,0 +1,23 @@
+tipo,caminho_ou_arquivo,bytes,sha256,observacao
+src_texto,src/main/java/com/redfu/botaceleste/BotaCelesteMod.java,4656,0d4ac64c229cf26e42ae2339599682402ecb0659fa9e07be6f7aeb0828732b8e,incluido no repo (texto)
+src_texto,src/main/java/com/redfu/botaceleste/client/BotaCelesteClient.java,6519,625345d5b541a10fc30e4f85c39e25922cab24aa22f34bb20586d382075f28ca,incluido no repo (texto)
+src_texto,src/main/resources/assets/bota_celeste/equipment/celestial.json,136,fb2c526e7b8d4deea8a48bf2863da19708704182bdd46061ad29d32f592c1791,incluido no repo (texto)
+src_texto,src/main/resources/assets/bota_celeste/items/celestial_boots.json,89,dd87870139e05cd26843924a42ac010b45acbad09626ca12d671aae76228250d,incluido no repo (texto)
+src_texto,src/main/resources/assets/bota_celeste/lang/en_us.json,59,a76536cc1386ee0965203c26bc51e80e942a4b16dba40aec8af7c24181f34f29,incluido no repo (texto)
+src_texto,src/main/resources/assets/bota_celeste/lang/pt_br.json,56,10eeba041aadc5457eaa8622189bc2d516960904716c5f2afb74195f0589d107,incluido no repo (texto)
+src_texto,src/main/resources/assets/bota_celeste/models/item/celestial_boots.json,104,c6925eb6ac5518b9d8662f8dd99adb7e3addaaee3558faff6c8bebdec792eb8f,incluido no repo (texto)
+src_binario,src/main/resources/assets/bota_celeste/textures/entity/celestial_wing.png,447,84cc041afade48af600a8c79f6c9494027a2f3da1c8afb9dd1a34cc47419fe32,"NAO incluido: binario, upload manual (conector so envia texto)"
+src_binario,src/main/resources/assets/bota_celeste/textures/entity/equipment/humanoid/celestial.png,1119,3f68684c24637d412662eedd8f1560b7b326556082c4cc75b66f5a6018eaae08,"NAO incluido: binario, upload manual (conector so envia texto)"
+src_binario,src/main/resources/assets/bota_celeste/textures/item/celestial_boots.png,313,ce75e1d716e5706811ea2d83a2052cdf1917ff799afc71c16e6254161ae2be7c,"NAO incluido: binario, upload manual (conector so envia texto)"
+src_texto,src/main/resources/data/bota_celeste/recipe/celestial_boots.json,314,50c0b481fe039bc7e6a3dd3eb660010c2147188820346d4fe9bf0becce1acebc,incluido no repo (texto)
+src_texto,src/main/resources/fabric.mod.json,576,be18ad1d9313de2cc9d3623e39a64e444f834c944b86ec30b4571ae442aaa896,incluido no repo (texto)
+jar_historico,bota-celeste-1.0.0+26.3.jar,9500,86d97e1e3f5a42ddcced776f993b002c8eac926dd6ae694f97dace5e87b12d0d,"versao 1.0.0; fora do repo, candidato a Release/tag; origem goals files"
+jar_historico,bota-celeste-1.0.1+26.3.jar,9518,8f28e6da0082cea233e8403cae14de6a5328b572711ed6751a4835cb4f50b58c,"versao 1.0.1; fora do repo, candidato a Release/tag; origem goals files"
+jar_historico,bota-celeste-1.0.2+26.3.jar,9719,c7cc9cfd7aa99038fc13610b54e43f188ed9dbcfbf271cfe92c6ce3250d3a753,"versao 1.0.2; fora do repo, candidato a Release/tag; origem goals files"
+jar_historico,bota-celeste-1.1.0+26.3.jar,13230,619f330619da1108b2730d0240b96daa3afaa0b740a1ceedf7881bb3dbbf347b,"versao 1.1.0; fora do repo, candidato a Release/tag; origem goals files"
+jar_historico,bota-celeste-1.1.1+26.3.jar,13377,f5941665e6c6ba3840ec660ca03af71ad682d4bea424f853904c7a58fc4ae284,"versao 1.1.1; fora do repo, candidato a Release/tag; origem goals files"
+jar_historico,bota-celeste-1.1.2+26.3.jar,13868,8a90b111a5652bd43d085064fdeb4d149e8455d10257d9b389911756135ae1be,"versao 1.1.2; fora do repo, candidato a Release/tag; origem goals files"
+jar_historico,bota-celeste-1.1.3+26.3.jar,14008,b504023e6d612f4b3d4d5cb13ce6bd09bd069ca263a5f47f23a1355c7f711904,"versao 1.1.3; fora do repo, candidato a Release/tag; origem goals files"
+jar_historico,bota-celeste-1.1.4+26.3.jar,13981,8c5380394849499b889cacb42c611e4319191c95e0b431089641a992fa4c32a8,"versao 1.1.4; fora do repo, candidato a Release/tag; origem goals files"
+jar_historico,bota-celeste-1.1.5+26.3.jar,13851,4465aa97d87c73658336fe823deb8a3eced5efde6dd7affe9c2915ab8fbffe59,"versao 1.1.5; fora do repo, candidato a Release/tag; origem goals files"
+jar_historico,bota-celeste-1.1.6+26.3.jar,14833,1095f527abb09835abbe1dd67629d38ece81af1ef9f0e3f18154dfdf2defbc14,"versao 1.1.6; fora do repo, candidato a Release/tag; origem goals files"

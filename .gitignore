@@ -1,0 +1,21 @@
+# Build
+build/
+.gradle/
+run/
+out/
+*.class
+# Jars (releases no GitHub, nao no repo)
+*.jar
+# IDE / SO
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+# Segredos
+.env
+*.env
+credentials*
+*secret*
+*.pem
+*.key

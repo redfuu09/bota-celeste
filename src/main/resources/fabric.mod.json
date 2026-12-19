@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "bota_celeste",
+  "version": "1.1.6",
+  "name": "Bota Celeste",
+  "description": "Botas celestes que liberam o voo do criativo no survival, gastando fome enquanto voa.",
+  "authors": [
+    "redfu"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.redfu.botaceleste.BotaCelesteMod"
+    ],
+    "client": [
+      "com.redfu.botaceleste.client.BotaCelesteClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.168.0+26.3"
+  }
+}

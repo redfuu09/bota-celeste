@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": "minecraft:nether_star",
+    "M": "minecraft:phantom_membrane",
+    "E": "minecraft:elytra",
+    "B": "minecraft:netherite_boots"
+  },
+  "pattern": [" S ", "MEM", " B "],
+  "result": { "id": "bota_celeste:celestial_boots" }
+}
